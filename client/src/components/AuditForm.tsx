@@ -28,12 +28,30 @@ export default function AuditForm() {
   });
 
   function onSubmit(values: z.infer<typeof formSchema>) {
-    console.log(values);
-    toast({
-      title: "Audit Request Received!",
-      description: "We'll analyze your site and send your free report shortly.",
-    });
-    form.reset();
+    // Netlify Forms submission
+    fetch("/", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams({
+        "form-name": "audit-form",
+        ...values,
+      } as any).toString(),
+    })
+      .then(() => {
+        toast({
+          title: "Audit Request Received!",
+          description: "We'll analyze your site and send your free report shortly.",
+        });
+        form.reset();
+      })
+      .catch((error) => {
+        console.error(error);
+        toast({
+          title: "Error",
+          description: "Something went wrong. Please try again later.",
+          variant: "destructive",
+        });
+      });
   }
 
   return (
@@ -81,6 +99,7 @@ export default function AuditForm() {
             <CardContent>
               <Form {...form}>
                 <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
+                  <input type="hidden" name="form-name" value="audit-form" />
                   <FormField
                     control={form.control}
                     name="name"
