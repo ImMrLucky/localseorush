@@ -26,8 +26,7 @@ export default function Navbar() {
 
         <div className="hidden md:flex items-center gap-8 text-sm font-medium text-muted-foreground">
           <a href="#services" className="hover:text-primary transition-colors">Services</a>
-          <a href="#process" className="hover:text-primary transition-colors">Process</a>
-          <a href="#why-us" className="hover:text-primary transition-colors">Why Us</a>
+          <a href="#case-study" className="hover:text-primary transition-colors">Case Results</a>
         </div>
 
         <Button 
