@@ -1,4 +1,4 @@
-import logoImage from "@assets/generated_images/logo_with_green_background_and_white_runner.png";
+import logoImage from "@assets/generated_images/green_circle_logo_with_running_man.png";
 
 export default function Footer() {
   return (
