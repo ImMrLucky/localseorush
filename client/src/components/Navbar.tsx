@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import logoImage from "@assets/generated_images/green_circle_logo_with_running_man.png";
+import logoImage from "@assets/circle-logo_1765319100826.png";
 
 export default function Navbar() {
   const scrollToAudit = () => {
