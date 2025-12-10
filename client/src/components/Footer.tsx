@@ -1,4 +1,6 @@
+import { Link } from "wouter";
 import logoImage from "@assets/circle-logo_1765319100826.png";
+import ContactModal from "@/components/ContactModal";
 
 export default function Footer() {
   return (
@@ -22,20 +24,26 @@ export default function Footer() {
           <div>
             <h3 className="font-semibold text-white mb-4">Services</h3>
             <ul className="space-y-2 text-sm text-slate-400">
-              <li><a href="#" className="hover:text-primary">Local SEO</a></li>
-              <li><a href="#" className="hover:text-primary">GMB Optimization</a></li>
-              <li><a href="#" className="hover:text-primary">Content Marketing</a></li>
-              <li><a href="#" className="hover:text-primary">Link Building</a></li>
+              <li>Local SEO</li>
+              <li>Google Ads</li>
+              <li>Content Marketing</li>
+              <li>Link Building</li>
             </ul>
           </div>
 
           <div>
             <h3 className="font-semibold text-white mb-4">Company</h3>
             <ul className="space-y-2 text-sm text-slate-400">
-              <li><a href="#" className="hover:text-primary">About Us</a></li>
-              <li><a href="#" className="hover:text-primary">Contact</a></li>
-              <li><a href="#" className="hover:text-primary">Privacy Policy</a></li>
-              <li><a href="#" className="hover:text-primary">Terms of Service</a></li>
+              <li>
+                <ContactModal>
+                  <button className="hover:text-primary text-left">Contact</button>
+                </ContactModal>
+              </li>
+              <li>
+                <Link href="/privacy-policy">
+                  <a className="hover:text-primary">Privacy Policy</a>
+                </Link>
+              </li>
             </ul>
           </div>
         </div>

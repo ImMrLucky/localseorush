@@ -3,8 +3,8 @@ import { Map, Search, BarChart3, MessageSquare } from "lucide-react";
 
 const services = [
   {
-    title: "Google Business Profile",
-    description: "Full optimization of your GMB profile to appear in the local 3-pack and map results.",
+    title: "Google Ads",
+    description: "Strategic paid search campaigns that target high-intent local customers looking for your services right now.",
     icon: Map,
   },
   {
